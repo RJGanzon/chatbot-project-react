@@ -1,0 +1,80 @@
+.send-button {
+    background-color: rgb(25, 135, 84);
+    color: white;
+    padding: 12px 20px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+
+}
+
+.chat-input {
+    padding: 12px 15px;
+    border-radius: 10px;
+    border-width: 1px;
+    font-size: 15px;
+    flex-grow: 1;
+}
+
+.chat-input-container {
+    display:flex;
+}
+
+.chat-message-container {
+    flex-grow: 1;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+
+.chat-message-filler {
+    text-align: center;
+    color: rgb(104, 102, 102);
+}
+
+.app-container {
+    display:flex;
+    flex-direction: column;
+    height: 100vh;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+}
+
+.chat-message-user, .chat-message-robot {
+    display: flex;
+    align-items: start;
+    margin:25px;
+    gap: 10px;
+}
+
+.chat-message-user img, .chat-message-robot img {
+    height: 45px;
+    border-radius: 45px;
+    object-fit: cover;
+}
+
+
+.chat-message-user {
+    justify-content: end;
+}
+.chat-message-robot {
+    justify-content: start;
+}
+
+.chat-message-text {
+    max-width: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    background-color: rgb(238, 238, 238);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.chat-message-loading {
+    height: 40px;
+    margin:-15px;
+}
